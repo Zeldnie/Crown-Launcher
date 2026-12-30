@@ -47,6 +47,44 @@ This build is an early release and may contain bugs, incomplete features, or com
 - 💻 pc version is only available, mobile version will be available in the future. 
 - 🔧 More features, improvements, and compatibility updates are planned for future releases.
 
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/title-screen.png" width="100%" alt="Crown Launcher Title Screen">
+      <br>
+      <b>👑 Animated Title Screen</b>
+      <br>
+      <sub>Custom animated title screen featuring the Crown Launcher theme.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/starting.png" width="100%" alt="Crown Launcher Gameplay">
+      <br>
+      <b>🎮 Loads the game</b>
+      <br>
+      <sub>Play Pokémon Crown in it.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/settings.png" width="100%" alt="Crown Launcher Settings">
+      <br>
+      <b>⚙️ Settings and Customization</b>
+      <br>
+      <sub>Customize display settings, shaders, filters, and audio.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/controller-test.png" width="100%" alt="Crown Launcher Controller Test">
+      <br>
+      <b>🎮 Controller Support</b>
+      <br>
+      <sub>Test your gamepad and configure controller inputs.</sub>
+    </td>
+  </tr>
+</table>
+
  
 ### 📝 Disclaimer
  
