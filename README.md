@@ -1,3 +1,4 @@
+<img width="1248" height="831" alt="Gemini_Generated_Image_78bf7d890fe6d423" src="https://github.com/user-attachments/assets/52377cca-b410-4339-8a38-e454de763037" />
 # 👑 Crown-Launcher
  
 All notable changes to this project are documented in this file. ✨
