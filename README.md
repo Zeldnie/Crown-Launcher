@@ -1,4 +1,5 @@
-![Uploading IMG_20261231_002147.png…]()
+<img width="1248" height="522" alt="IMG_20261231_002147" src="https://github.com/user-attachments/assets/b681e38d-8160-485b-ad93-ea8e8b08be4a" />
+
 # 👑 Crown-Launcher
  
 All notable changes to this project are documented in this file. ✨
