@@ -62,7 +62,7 @@ This build is an early release and may contain bugs, incomplete features, or com
     <td align="center" width="50%">
       <img src="screenshots/starting.png" width="100%" alt="Crown Launcher Gameplay">
       <br>
-      <b>🎮 Loads the game</b>
+      <b>🎮 Loads the Game</b>
       <br>
       <sub>Play Pokémon Crown in it.</sub>
     </td>
@@ -80,7 +80,7 @@ This build is an early release and may contain bugs, incomplete features, or com
       <br>
       <b>🎮 Controller Support</b>
       <br>
-      <sub>Test your gamepad and configure controller inputs.</sub>
+      <sub>Test your game controller.</sub>
     </td>
   </tr>
 </table>
