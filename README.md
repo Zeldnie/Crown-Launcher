@@ -44,9 +44,9 @@ This build is an early release and may contain bugs, incomplete features, or com
 #### ⚙️ Compatibility
  
 - 🧩 Currently supports **Pokémon Crown Beta 1v9 only**.
-- 💻 pc version is only available, mobile version will be available in the future. 
+- 💻 Pc version is only available, mobile version will be available in the future. 
 - 🔧 More features, improvements, and compatibility updates are planned for future releases.
-
+- 🧵 This application is build from scratch and currently in beta version so expect it to be laggy and buggy.
 
 ## 📸 Screenshots
 
