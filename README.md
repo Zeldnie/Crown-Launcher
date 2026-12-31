@@ -95,3 +95,5 @@ This is an unofficial fan project. It is not affiliated with, endorsed by, or as
 👑 **Thank you for checking out Crown Launcher!**
  
 *Stay tuned for future updates and improvements.* 🚀
+
+❓ *Find any bugs don't be shy to reach out here*
