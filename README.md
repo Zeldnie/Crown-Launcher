@@ -1,4 +1,4 @@
-<img width="720" height="480" alt="crown_title_with_logo" src="https://github.com/user-attachments/assets/2566e176-f6c6-4ea2-b1bd-20feffce1bb7" />
+<img width="960" height="540" alt="crown_title_with_logo" src="https://github.com/user-attachments/assets/6b5ca75a-f20e-49cc-89db-51868093c29b" />
 
 # 👑 Crown-Launcher
 
