@@ -14,7 +14,10 @@ It is currently in beta and may contain bugs, incomplete features, or compatibil
 
 - 🎬 Animated title screen.
 - 📋 In-game menu with **Resume**, **Reset Game**, **Exit to Title**, and **Yes/No** confirmation options.
-- 🗺️ Minimap with a larger map view that you can drag and zoom.
+- 🗺️ Minimap that reveals areas as you explore and shows your character's Town Map icon.
+- 🔍 Larger map view that you can drag and zoom while the game keeps running.
+- 💾 Quick save and quick load.
+- ⌨️ Custom key bindings, from the title screen or the in-game menu.
 - 🎵 Separate music and sound-effect toggles.
 - 🔊 Adjustable volume control.
 - ⏸️ Pause and fast-forward.
@@ -34,14 +37,30 @@ It is currently in beta and may contain bugs, incomplete features, or compatibil
 
 ### ⚙️ Compatibility
 
-- 🧩 Currently supports **Pokémon Crown Beta 1v9 only**.
+- 🧩 Currently supports **Pokémon Crown Beta 1v9 only**. Beta 2 will be available soon.
 - 💻 Only the PC version is available for now. A mobile version will be available in the future.
 - 🔧 More features, improvements, and compatibility updates are planned for future releases.
 - 🧵 This application is built from scratch and is still in beta, so expect some lag and bugs.
 
+## ⌨️ Default Controls
+
+| Action | Key |
+| --- | --- |
+| A / B | Z / X |
+| L / R | A / S |
+| Start / Select | Enter / Backspace |
+| Move | Arrow keys |
+| Fast-forward | Space |
+| Pause | P |
+| Quick save / Quick load | F5 / F8 |
+| Full screen | F11 |
+| Menu | Esc |
+
+Keys can be changed under **Controls** on the title screen or **Options → Key Binds** in game. **Esc** always opens the menu.
+
 ## 📝 Disclaimer
 
-This is an unofficial fan project. It is not affiliated with, endorsed by, or associated with Nintendo, Game Freak, The Pokémon Company, or the creators of Pokémon Crown.
+This is an unofficial fan project. It is not affiliated with, endorsed by, or associated with Nintendo, Game Freak, The Pokémon Company, or the creators of Pokémon Crown. This project is free and not clearly **FOR SALE**.
 
 ***
 
@@ -50,3 +69,4 @@ This is an unofficial fan project. It is not affiliated with, endorsed by, or as
 *Stay tuned for future updates and improvements.* 🚀
 
 ❓ *Found a bug? Don't be shy, reach out here.*
+
